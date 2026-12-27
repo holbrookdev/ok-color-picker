@@ -3,6 +3,7 @@
   "version": "0.0.0",
   "author": "Brian Holbrook <83974085+holbrookdev@users.noreply.github.com>",
   "scripts": {
+    "test": "tsc --target es2018 --module commonjs --outDir .test.local test/contrast.ts && node .test.local/test/contrast.js",
     "dev": "vite --host",
     "build": "tsc && vite build",
     "preview": "vite preview --host"
