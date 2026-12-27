@@ -131,7 +131,7 @@ export function relativeLuminanceW3C(
 
 export function contrastRatioW3C(srgb1: Color, srgb2: Color) {
   srgb1 = <Color>srgb1.map((v) => v / 255);
-  srgb2 = <Color>srgb1.map((v) => v / 255);
+  srgb2 = <Color>srgb2.map((v) => v / 255);
   const [L1, L2] = [
     relativeLuminanceW3C(...srgb1),
     relativeLuminanceW3C(...srgb2)
